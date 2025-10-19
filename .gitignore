@@ -1,0 +1,23 @@
+# Java class files
+*.class
+
+# OS-generated files
+.DS_Store
+desktop.ini
+
+# IDE files
+.idea/
+*.iml
+
+# Local test directory
+/test/
+
+# Organized output directories
+/Images/
+/Videos/
+/Music/
+/Documents/
+/Archives/
+/Executables/
+/Disk Images/
+/Others/
